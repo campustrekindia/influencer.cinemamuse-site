@@ -74,8 +74,10 @@
     <!-- Navigation -->
     <nav class="fixed w-full z-50 bg-muse-dark/90 backdrop-blur-md border-b border-white/10">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="font-serif text-2xl font-bold tracking-tighter text-white">MUSE<span class="text-muse-gold">.</span> <span class="text-xs font-sans font-normal tracking-widest text-gray-400 ml-2 border-l border-gray-600 pl-2">COLLECTIVE</span></a>
-            <a href="#apply" class="hidden md:block bg-white text-black px-6 py-2 text-[10px] font-bold uppercase tracking-widest hover:bg-muse-gold transition-colors">Apply Now</a>
+            <!-- Adjusted font size for mobile -->
+            <a href="index.html" class="font-serif text-xl md:text-2xl font-bold tracking-tighter text-white truncate">MUSE<span class="text-muse-gold">.</span> <span class="text-[10px] md:text-xs font-sans font-normal tracking-widest text-gray-400 ml-2 border-l border-gray-600 pl-2">COLLECTIVE</span></a>
+            <!-- Apply button visible on mobile now -->
+            <a href="#apply" class="bg-white text-black px-4 py-2 md:px-6 md:py-2 text-[10px] font-bold uppercase tracking-widest hover:bg-muse-gold transition-colors">Apply</a>
         </div>
     </nav>
 
@@ -92,7 +94,7 @@
 
         <div class="relative z-20 text-center px-6 max-w-4xl mx-auto mt-16">
             <span class="block text-muse-gold text-xs md:text-sm font-bold uppercase tracking-[0.5em] mb-6 reveal">Creator Accelerator</span>
-            <h1 class="font-serif text-5xl md:text-8xl leading-none mb-6 reveal transition-delay-100">
+            <h1 class="font-serif text-4xl md:text-8xl leading-tight md:leading-none mb-6 reveal transition-delay-100">
                 Start Your <br>
                 <span class="gradient-text">Legacy.</span>
             </h1>
@@ -112,13 +114,13 @@
     </header>
 
     <!-- The Manifesto -->
-    <section id="manifesto" class="py-24 bg-muse-dark border-t border-white/5 relative overflow-hidden">
+    <section id="manifesto" class="py-16 md:py-24 bg-muse-dark border-t border-white/5 relative overflow-hidden">
         <div class="absolute top-0 right-0 w-64 h-64 bg-muse-gold/10 rounded-full blur-[100px]"></div>
-        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-center">
             <div class="reveal">
-                <h2 class="font-serif text-4xl md:text-5xl mb-6">From Viewer <br><span class="italic text-gray-500">to Visionary</span></h2>
+                <h2 class="font-serif text-3xl md:text-5xl mb-6">From Viewer <br><span class="italic text-gray-500">to Visionary</span></h2>
                 <div class="w-20 h-1 bg-muse-gold mb-8"></div>
-                <div class="space-y-6 text-gray-400 font-light leading-relaxed text-lg">
+                <div class="space-y-6 text-gray-400 font-light leading-relaxed text-base md:text-lg">
                     <p>Everyone starts somewhere. But the <strong class="text-white">Muse Collective</strong> ensures you don't start alone.</p>
                     <p>We aren't looking for finished products. We are looking for potential. If you have a passion for cinema, an eye for fashion, or a voice that needs to be heard, we will give you the tools to turn that into influence.</p>
                     <p class="text-white font-normal border-l-2 border-muse-gold pl-4">Stop waiting for "the right time." The camera is rolling.</p>
@@ -128,86 +130,86 @@
                 <!-- NEW IMAGES INTEGRATED HERE -->
                 <div class="relative group">
                     <div class="absolute inset-0 bg-muse-gold/20 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="https://i.ibb.co/HpT6WRst/unnamed.jpg" class="w-full h-80 object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <img src="https://i.ibb.co/HpT6WRst/unnamed.jpg" class="w-full h-48 md:h-80 object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
                 </div>
-                <div class="relative group mt-12">
+                <div class="relative group mt-8 md:mt-12">
                      <div class="absolute inset-0 bg-muse-gold/20 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
-                    <img src="https://i.ibb.co/20B4FzXf/unnamed-1.jpg" class="w-full h-80 object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <img src="https://i.ibb.co/20B4FzXf/unnamed-1.jpg" class="w-full h-48 md:h-80 object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
                 </div>
             </div>
         </div>
     </section>
 
     <!-- The Perks (Enhanced) -->
-    <section id="perks" class="py-24 bg-neutral-900 text-white relative">
+    <section id="perks" class="py-16 md:py-24 bg-neutral-900 text-white relative">
         <!-- Background Grid -->
         <div class="absolute inset-0 opacity-10" style="background-image: linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px); background-size: 40px 40px;"></div>
         
         <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="text-center mb-20 reveal">
+            <div class="text-center mb-12 md:mb-20 reveal">
                 <span class="text-muse-gold text-xs font-bold uppercase tracking-widest">The Creator Ecosystem</span>
-                <h2 class="font-serif text-4xl md:text-6xl mt-4">Unlock Your Potential</h2>
-                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">We invest in our creators. Here is what you get from Day 1.</p>
+                <h2 class="font-serif text-3xl md:text-6xl mt-4">Unlock Your Potential</h2>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-sm md:text-base">We invest in our creators. Here is what you get from Day 1.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Perk 1 -->
-                <div class="glass-card p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold">
+                <div class="glass-card p-6 md:p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold">
                     <div class="flex justify-between items-start mb-6">
                         <div class="bg-white/10 p-3 rounded-full text-muse-gold"><i data-lucide="ticket" class="w-6 h-6"></i></div>
                         <span class="text-[10px] font-bold uppercase text-gray-500">Access</span>
                     </div>
-                    <h3 class="font-serif text-2xl mb-3 group-hover:text-muse-gold transition-colors">VIP Premiere Invites</h3>
+                    <h3 class="font-serif text-xl md:text-2xl mb-3 group-hover:text-muse-gold transition-colors">VIP Premiere Invites</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">Skip the line. Get guaranteed guest list spots for regional movie premieres, trailer launches, and our exclusive "Muse Gala" nights in Mumbai & Hyderabad.</p>
                 </div>
 
                 <!-- Perk 2 -->
-                <div class="glass-card p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-100">
+                <div class="glass-card p-6 md:p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-100">
                      <div class="flex justify-between items-start mb-6">
                         <div class="bg-white/10 p-3 rounded-full text-muse-gold"><i data-lucide="zap" class="w-6 h-6"></i></div>
                         <span class="text-[10px] font-bold uppercase text-gray-500">Growth</span>
                     </div>
-                    <h3 class="font-serif text-2xl mb-3 group-hover:text-muse-gold transition-colors">500k+ Audience Reach</h3>
+                    <h3 class="font-serif text-xl md:text-2xl mb-3 group-hover:text-muse-gold transition-colors">500k+ Audience Reach</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">Don't build from scratch. We feature your content on the main <strong>Muse</strong> website and social channels, putting your work in front of half a million cinema lovers.</p>
                 </div>
 
                 <!-- Perk 3 -->
-                <div class="glass-card p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-200">
+                <div class="glass-card p-6 md:p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-200">
                      <div class="flex justify-between items-start mb-6">
                         <div class="bg-white/10 p-3 rounded-full text-muse-gold"><i data-lucide="gift" class="w-6 h-6"></i></div>
                         <span class="text-[10px] font-bold uppercase text-gray-500">Lifestyle</span>
                     </div>
-                    <h3 class="font-serif text-2xl mb-3 group-hover:text-muse-gold transition-colors">The Muse PR Box</h3>
+                    <h3 class="font-serif text-xl md:text-2xl mb-3 group-hover:text-muse-gold transition-colors">The Muse PR Box</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">Receive our coveted monthly kits containing limited edition cinematic memorabilia, beauty essentials, and high-street fashion accessories.</p>
                 </div>
 
                 <!-- Perk 4 -->
-                <div class="glass-card p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-300">
+                <div class="glass-card p-6 md:p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-300">
                      <div class="flex justify-between items-start mb-6">
                         <div class="bg-white/10 p-3 rounded-full text-muse-gold"><i data-lucide="users" class="w-6 h-6"></i></div>
                         <span class="text-[10px] font-bold uppercase text-gray-500">Education</span>
                     </div>
-                    <h3 class="font-serif text-2xl mb-3 group-hover:text-muse-gold transition-colors">Industry Mentorship</h3>
+                    <h3 class="font-serif text-xl md:text-2xl mb-3 group-hover:text-muse-gold transition-colors">Industry Mentorship</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">Quarterly masterclasses with real industry insiders—stylists, film marketers, and directors—who will teach you how to turn your passion into a profession.</p>
                 </div>
 
                 <!-- Perk 5 -->
-                <div class="glass-card p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-400">
+                <div class="glass-card p-6 md:p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-400">
                      <div class="flex justify-between items-start mb-6">
                         <div class="bg-white/10 p-3 rounded-full text-muse-gold"><i data-lucide="briefcase" class="w-6 h-6"></i></div>
                         <span class="text-[10px] font-bold uppercase text-gray-500">Money</span>
                     </div>
-                    <h3 class="font-serif text-2xl mb-3 group-hover:text-muse-gold transition-colors">Paid Brand Deals</h3>
+                    <h3 class="font-serif text-xl md:text-2xl mb-3 group-hover:text-muse-gold transition-colors">Paid Brand Deals</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">We prioritize our Collective members for paid campaigns with our partner brands. Get your first paycheck as a creator through our vetted opportunities.</p>
                 </div>
 
                 <!-- Perk 6 -->
-                <div class="glass-card p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-500">
+                <div class="glass-card p-6 md:p-8 hover:bg-white/5 transition-all duration-500 group reveal border-t-4 border-t-transparent hover:border-t-muse-gold transition-delay-500">
                      <div class="flex justify-between items-start mb-6">
                         <div class="bg-white/10 p-3 rounded-full text-muse-gold"><i data-lucide="video" class="w-6 h-6"></i></div>
                         <span class="text-[10px] font-bold uppercase text-gray-500">Production</span>
                     </div>
-                    <h3 class="font-serif text-2xl mb-3 group-hover:text-muse-gold transition-colors">Content Studio Pass</h3>
+                    <h3 class="font-serif text-xl md:text-2xl mb-3 group-hover:text-muse-gold transition-colors">Content Studio Pass</h3>
                     <p class="text-gray-400 text-sm leading-relaxed">Need assets? Get free access to our library of high-res movie stills, licensed music, and professional editing presets to make your content pop.</p>
                 </div>
             </div>
@@ -215,14 +217,14 @@
     </section>
 
     <!-- Application Form -->
-    <section id="apply" class="py-24 bg-muse-dark relative">
+    <section id="apply" class="py-16 md:py-24 bg-muse-dark relative">
         <div class="max-w-3xl mx-auto px-6 relative z-10">
             <div class="text-center mb-12 reveal">
-                <h2 class="font-serif text-4xl md:text-6xl mb-4">Claim Your Spot</h2>
-                <p class="text-gray-400">Tell us your story. Show us your vision.</p>
+                <h2 class="font-serif text-3xl md:text-6xl mb-4">Claim Your Spot</h2>
+                <p class="text-gray-400 text-sm md:text-base">Tell us your story. Show us your vision.</p>
             </div>
 
-            <form id="influencer-form" class="space-y-8 reveal transition-delay-100 bg-white/5 p-8 md:p-12 border border-white/10 backdrop-blur-sm">
+            <form id="influencer-form" class="space-y-6 md:space-y-8 reveal transition-delay-100 bg-white/5 p-6 md:p-12 border border-white/10 backdrop-blur-sm">
                 <input type="hidden" name="form_type" value="Influencer Application - ₹1299 Plan">
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
